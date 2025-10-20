@@ -1,0 +1,20 @@
+**/build
+**/.vscode
+**/*.egg-info
+# **/guoty_scripts
+**/__pycache__
+**/*.so
+**/.deps
+.cursorignore
+*.log
+**/.eval_results
+*.csv
+gllm/vllm_flash_attn/__init__.py
+gllm/vllm_flash_attn/flash_attn_interface.py
+guoty_scripts/
+logs/
+experiments/datasets/
+experiments/results/
+*.pdf
+backup/
+experiments/length_distribution/
