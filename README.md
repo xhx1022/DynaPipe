@@ -36,3 +36,8 @@ python benchmarks/benchmark_serving.py --backend $BACKEND --model $MODEL \
         --num-prompts $NUM_PROMPTS --port $PORT --trust-remote-code \
         --request-rate $REQUEST_RATE
 ```
+
+
+
+### Acknowledgements
+This project builds upon the foundational work of [gLLM: Global Balanced Pipeline Parallelism System for Distributed LLM Serving with Token Throttling](https://github.com/gty111/gLLM).
