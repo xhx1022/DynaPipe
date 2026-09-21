@@ -1,3 +1,5 @@
+
+
 <p align="center">
     <img src="doc/pic/overview.png" height=240>
 </p>
@@ -25,7 +27,7 @@ pip install --verbose -e .
 ```
 # To enable prefix caching, add "--enable-prefix-caching"
 # To enable pipeline parallelism, add "--pp $PP_DEGREE"
-python -m gllm.entrypoints.api_server --port $PORT --model-path $MODEL_PATH --enable-adjust-ayers
+python -m gllm.entrypoints.api_server --port $PORT --model-path $MODEL_PATH --enable-adjust-layers
 ```
 
 
